@@ -1,0 +1,27 @@
+{
+  "type": "tutorial",
+  "title": "The Power Of Making Grids in Blender",
+  "url": "https://www.youtube.com/watch?v=QFca1ofxzsY",
+  "platform": "youtube",
+  "priceType": "free",
+  "creator": "Ducky 3D",
+  "language": "en",
+  "level": [
+    "intermediate"
+  ],
+  "categories": [
+    "motion_design"
+  ],
+  "goals": [],
+  "duration": "24分",
+  "recommendedOrder": null,
+  "summary": "The Power Of Making Grids in Blender — a recent Blender tutorial by Ducky 3D.",
+  "comment": null,
+  "affiliateUrl": null,
+  "isAffiliate": false,
+  "isPr": false,
+  "updatedAt": "2026-12-14",
+  "status": "active",
+  "publishedAt": "2026-11-30",
+  "blenderVersion": null
+}

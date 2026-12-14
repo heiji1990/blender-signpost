@@ -1,0 +1,28 @@
+{
+  "type": "tutorial",
+  "title": "Stylized car animation in Blender, a 2023 Patreon tutorial now free",
+  "url": "https://www.youtube.com/watch?v=GPoc98QaB00",
+  "platform": "youtube",
+  "priceType": "free",
+  "creator": "redblueen",
+  "language": "en",
+  "level": [
+    "intermediate"
+  ],
+  "categories": [
+    "cell_look",
+    "motion_design"
+  ],
+  "goals": [],
+  "duration": "17分",
+  "recommendedOrder": null,
+  "summary": "Stylized car animation in Blender, a 2023 Patreon tutorial now free — a recent Blender tutorial by redblueen.",
+  "comment": null,
+  "affiliateUrl": null,
+  "isAffiliate": false,
+  "isPr": false,
+  "updatedAt": "2026-12-14",
+  "status": "active",
+  "publishedAt": "2026-12-07",
+  "blenderVersion": null
+}

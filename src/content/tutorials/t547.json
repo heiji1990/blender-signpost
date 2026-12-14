@@ -1,0 +1,27 @@
+{
+  "type": "tutorial",
+  "title": "Gaussian Splats In Blender Complete Guide",
+  "url": "https://www.youtube.com/watch?v=msU8SBvDfkI",
+  "platform": "youtube",
+  "priceType": "free",
+  "creator": "Extra 3d",
+  "language": "en",
+  "level": [
+    "intermediate"
+  ],
+  "categories": [
+    "photorealistic"
+  ],
+  "goals": [],
+  "duration": "4分",
+  "recommendedOrder": null,
+  "summary": "Gaussian Splats In Blender Complete Guide — a recent Blender tutorial by Extra 3d.",
+  "comment": null,
+  "affiliateUrl": null,
+  "isAffiliate": false,
+  "isPr": false,
+  "updatedAt": "2026-12-14",
+  "status": "active",
+  "publishedAt": "2026-12-04",
+  "blenderVersion": null
+}

@@ -1,0 +1,27 @@
+{
+  "type": "tutorial",
+  "title": "Blender 5.3 DLSS Denoising ",
+  "url": "https://www.youtube.com/watch?v=hlQNpOo5hnk",
+  "platform": "youtube",
+  "priceType": "free",
+  "creator": "Extra 3d",
+  "language": "en",
+  "level": [
+    "intermediate"
+  ],
+  "categories": [
+    "photorealistic"
+  ],
+  "goals": [],
+  "duration": "1分",
+  "recommendedOrder": null,
+  "summary": "Blender 5.3 DLSS Denoising  — a recent Blender tutorial by Extra 3d.",
+  "comment": null,
+  "affiliateUrl": null,
+  "isAffiliate": false,
+  "isPr": false,
+  "updatedAt": "2026-12-14",
+  "status": "active",
+  "publishedAt": "2026-11-30",
+  "blenderVersion": "5.3"
+}
