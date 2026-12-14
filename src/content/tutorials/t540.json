@@ -1,0 +1,27 @@
+{
+  "type": "tutorial",
+  "title": "Final Boss Blender Doughnut Tutorial",
+  "url": "https://www.youtube.com/watch?v=8jN_vQd-Ra0",
+  "platform": "youtube",
+  "priceType": "free",
+  "creator": "Ducky 3D",
+  "language": "en",
+  "level": [
+    "intermediate"
+  ],
+  "categories": [
+    "motion_design"
+  ],
+  "goals": [],
+  "duration": "16分",
+  "recommendedOrder": null,
+  "summary": "Final Boss Blender Doughnut Tutorial — a recent Blender tutorial by Ducky 3D.",
+  "comment": null,
+  "affiliateUrl": null,
+  "isAffiliate": false,
+  "isPr": false,
+  "updatedAt": "2026-12-14",
+  "status": "active",
+  "publishedAt": "2026-12-09",
+  "blenderVersion": null
+}
